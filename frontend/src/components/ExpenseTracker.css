@@ -1,0 +1,129 @@
+/* Page Wrapper */
+.tracker-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #fff8f0;
+}
+
+/* Page Title */
+.tracker-page h1 {
+  color: #ff6600;
+  margin-bottom: 30px;
+}
+
+/* Tracker Card */
+.tracker-card {
+  background-color: #ffffff;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+/* Total Balance */
+.tracker-card h2 {
+  color: #ff6600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-section input {
+  flex: 1 1 45%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ff6600;
+  outline: none;
+}
+
+.input-section button {
+  flex: 1 1 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.input-section button:hover {
+  background-color: #ffa500;
+}
+
+/* Expenses Breakdown */
+.tracker-card h3 {
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
+.tracker-card ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.tracker-card li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #ffd9b3;
+}
+
+/* Delete Button */
+.delete-btn {
+  padding: 5px 10px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #ff1a1a;
+}
+
+/* Dashboard Button */
+.dashboard-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dashboard-btn:hover {
+  background-color: #ffa500;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .input-section input {
+    flex: 1 1 100%;
+  }
+
+  .input-section button {
+    margin-top: 10px;
+  }
+}

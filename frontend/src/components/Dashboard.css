@@ -1,0 +1,40 @@
+.dashboard-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 50px 20px;
+  background-color: #fff8f0;
+  text-align: center;
+}
+
+.dashboard-page h1 {
+  color: #ff6600;
+  margin-bottom: 30px;
+}
+
+.charts-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.chart-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  max-width: 500px;
+  flex: 1 1 400px;
+}
+
+.chart-card h2 {
+  color: #ff6600;
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .charts-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
